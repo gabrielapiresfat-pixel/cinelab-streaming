@@ -1,6 +1,6 @@
 # Relatório — Grafo de Recomendações (Neo4j)
 Laboratório de Banco de Dados — Prof. Eduardo Freitas — Sistema 2: Plataforma de Streaming — Grupo 2
-Integrantes: [nome 1], [nome 2], [nome 3]
+Integrantes: Diogo, Henrique Levanteze de Oliveira e Daniel Oliveira da Silva
 
 ## 1. Aplicação
 Módulo de recomendação de uma plataforma de streaming, usando o banco de grafos Neo4j. O grafo tem nós de usuários, títulos, atores, diretores e gêneros, ligados por arestas ASSISTIU, ATUOU_EM, DIRIGIU e PERTENCE_A. A aplicação (Flask, em container) consulta o banco em Cypher e exibe recomendações, "quem assistiu X também assistiu Y" e caminhos entre atores. Tudo roda via Docker Compose (containers neo4j e app).

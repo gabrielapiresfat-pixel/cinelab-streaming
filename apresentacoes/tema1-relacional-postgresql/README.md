@@ -1,6 +1,6 @@
 # Tema 1 · Assinaturas, Faturamento e Contas (Banco Relacional · SQL)
 
-Grupo: Gabriela Christani Pires e Carolina
+Grupo: Gabriela Christani Pires e Carolina Fernanda Rodrigues Rabello
 
 Aplica o pipeline de Ciência de Dados do roteiro (extração, carga, transformação e visualização) ao módulo de assinaturas, faturamento e contas da plataforma de streaming. O dataset é o histórico de cobranças mensais dos assinantes: **500.000 faturas de 44.869 contas** entre janeiro de 2023 e dezembro de 2025.
 

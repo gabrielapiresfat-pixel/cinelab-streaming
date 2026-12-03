@@ -74,8 +74,8 @@ Identificadores combinados entre os grupos:
 
 | Tema | Integrantes |
 | :---: | :--- |
-| 1 | Gabriela Christani Pires, Carolina |
-| 2 | _a preencher_ |
-| 3 | _a preencher_ |
-| 4 | _a preencher_ |
-| 5 | _a preencher_ |
+| 1 | Gabriela Christani Pires e Carolina Fernanda Rodrigues Rabello |
+| 2 | Diogo, Henrique Levanteze de Oliveira e Daniel Oliveira da Silva |
+| 3 | Isadora Barbosa de Mato Leite Pereira, Caroline Juliana Silva de Araújo e Giovanna de França Guilherme |
+| 4 | Felipe de Farias Bonilha, Thiago de Lima Romariz Duarte e João Victor Casarino Briega |
+| 5 | Ezequiel da Silva, Samuel e Ryan Henrique Bezerra da Silva |
