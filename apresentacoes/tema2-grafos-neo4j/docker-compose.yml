@@ -1,0 +1,33 @@
+services:
+  neo4j:
+    image: neo4j:5-community
+    container_name: grafo_neo4j
+    environment:
+      NEO4J_AUTH: neo4j/senha12345
+    ports:
+      - "7474:7474"   # Neo4j Browser (interface web)
+      - "7687:7687"   # protocolo Bolt (usado pela aplicação)
+    volumes:
+      - neo4j_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p senha12345 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 20
+      start_period: 20s
+
+  app:
+    build: ./app
+    container_name: grafo_app
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USER: neo4j
+      NEO4J_PASSWORD: senha12345
+    ports:
+      - "5000:5000"
+    depends_on:
+      neo4j:
+        condition: service_healthy
+
+volumes:
+  neo4j_data:

@@ -1,0 +1,255 @@
+# Sistema 2 integrado: sobe os bancos e APIs de todos os temas + a interface CineLab.
+# Uso (dentro desta pasta):  docker compose up --build
+# Interface: http://localhost:3000
+
+name: cinelab
+
+services:
+  # ---------------- Interface (CineLab) ----------------
+  interface:
+    build: ./interface
+    ports:
+      - "3000:80"
+    restart: unless-stopped
+
+  # ---------------- Tema 1: Relacional (PostgreSQL) ----------------
+  # gera os CSVs com o gerar_dados.py do grupo (500 mil faturas) e carrega com \copy
+  t1-gerar:
+    image: python:3.12-slim
+    working_dir: /dados
+    command: sh -c "test -f faturas.csv || (pip install -q numpy pandas && python /tema1/gerar_dados.py)"
+    volumes:
+      - t1_csv:/dados
+      - ../apresentacoes/tema1-relacional-postgresql:/tema1:ro
+    restart: "no"
+
+  t1-postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: lab_dados
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+    ports:
+      - "5432:5432"
+    volumes:
+      - t1_pg:/var/lib/postgresql/data
+      - t1_csv:/dados:ro
+      - ../apresentacoes/tema1-relacional-postgresql/criar_tabelas.sql:/docker-entrypoint-initdb.d/01-criar_tabelas.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d lab_dados"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  t1-carga:
+    image: postgres:15-alpine
+    volumes:
+      - ./tema1/carga.sh:/carga.sh:ro
+    command: sh /carga.sh
+    depends_on:
+      t1-gerar:
+        condition: service_completed_successfully
+      t1-postgres:
+        condition: service_healthy
+    restart: "no"
+
+  # ---------------- Tema 2: Grafos (Neo4j) ----------------
+  t2-neo4j:
+    image: neo4j:5-community
+    environment:
+      NEO4J_AUTH: neo4j/senha12345
+    ports:
+      - "7474:7474"
+    volumes:
+      - t2_neo4j:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p senha12345 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 20
+      start_period: 20s
+
+  t2-app:
+    build: ../apresentacoes/tema2-grafos-neo4j/app
+    environment:
+      NEO4J_URI: bolt://t2-neo4j:7687
+      NEO4J_USER: neo4j
+      NEO4J_PASSWORD: senha12345
+    ports:
+      - "5000:5000"
+    depends_on:
+      t2-neo4j:
+        condition: service_healthy
+
+  # ---------------- Tema 3: Chave-valor (Redis) + PostgreSQL ----------------
+  t3-postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: streaming
+      POSTGRES_PASSWORD: streaming123
+      POSTGRES_DB: streaming
+    volumes:
+      - t3_postgres:/var/lib/postgresql/data
+      - ../apresentacoes/tema3-chave-valor-redis/database/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U streaming -d streaming"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  t3-redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  t3-api:
+    build: ../apresentacoes/tema3-chave-valor-redis
+    environment:
+      DATABASE_URL: postgresql://streaming:streaming123@t3-postgres:5432/streaming
+      REDIS_URL: redis://t3-redis:6379/0
+      CORS_ORIGINS: http://localhost:3000
+      ACCESS_TTL: "900"
+      REFRESH_TTL: "604800"
+      SESSION_TTL: "604800"
+      CACHE_TTL: "60"
+      RATE_LIMIT: "120"
+      RATE_WINDOW: "60"
+    ports:
+      - "8003:8000"
+    depends_on:
+      t3-postgres:
+        condition: service_healthy
+      t3-redis:
+        condition: service_healthy
+
+  # ---------------- Tema 4: Documentos (MongoDB) ----------------
+  t4-mongo:
+    image: mongo:7
+    volumes:
+      - t4_mongo:/data/db
+      - ../apresentacoes/tema4-documentos-mongodb/mongo-init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  t4-seed:
+    build: ../apresentacoes/tema4-documentos-mongodb/api
+    command: python -m app.seed
+    environment:
+      MONGO_URI: mongodb://t4-mongo:27017
+      MONGO_DB: streaming
+      SEED_COUNT: "5000"
+    depends_on:
+      t4-mongo:
+        condition: service_healthy
+    restart: "no"
+
+  # Filmes de domínio público (Wikimedia Commons) entram no catálogo com o campo "video"
+  t4-filmes:
+    image: mongo:7
+    command: >
+      mongoimport --uri mongodb://t4-mongo:27017/streaming --collection titulos
+      --jsonArray --mode upsert --upsertFields slug --file /filmes/filmes_dominio_publico.mongo.json
+    volumes:
+      - ./filmes:/filmes:ro
+    depends_on:
+      t4-seed:
+        condition: service_completed_successfully
+    restart: "no"
+
+  t4-api:
+    build: ../apresentacoes/tema4-documentos-mongodb/api
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+    environment:
+      MONGO_URI: mongodb://t4-mongo:27017
+      MONGO_DB: streaming
+    ports:
+      - "8004:8000"
+    depends_on:
+      t4-mongo:
+        condition: service_healthy
+      t4-seed:
+        condition: service_completed_successfully
+
+  # ---------------- Tema 5: Séries temporais (InfluxDB + Grafana) ----------------
+  tema5-influxdb:
+    image: influxdb:1.8
+    environment:
+      - INFLUXDB_DB=stream_telemetry
+      - INFLUXDB_ADMIN_USER=admin
+      - INFLUXDB_ADMIN_PASSWORD=adminpass
+    volumes:
+      - t5_influxdb:/var/lib/influxdb
+      - ../apresentacoes/tema5-series-temporais-influxdb/influxdb/init.iql:/docker-entrypoint-initdb.d/init.iql:ro
+
+  tema5-ingest:
+    build: ../apresentacoes/tema5-series-temporais-influxdb/ingest
+    depends_on:
+      - tema5-influxdb
+    environment:
+      - INGEST_PORT=8091
+      - INFLUX_WRITE_URL=http://tema5-influxdb:8086/write?db=stream_telemetry&u=admin&p=adminpass
+      - INFLUX_QUERY_URL=http://tema5-influxdb:8086/query?db=stream_telemetry&u=admin&p=adminpass
+    ports:
+      - "8091:8091"
+
+  tema5-grafana:
+    image: grafana/grafana:latest
+    depends_on:
+      - tema5-influxdb
+    ports:
+      - "3006:3000"
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_USERS_ALLOW_SIGN_UP=false
+      - GF_AUTH_ANONYMOUS_ENABLED=true
+      - GF_AUTH_ANONYMOUS_ORG_ROLE=Viewer
+    volumes:
+      - t5_grafana:/var/lib/grafana
+      - ../apresentacoes/tema5-series-temporais-influxdb/grafana/provisioning:/etc/grafana/provisioning:ro
+
+  # ---------------- Ferramentas para ver os bancos funcionando ----------------
+  # Tema 1 e 3: Adminer (tabelas e SQL no PostgreSQL)
+  adminer:
+    image: adminer:4
+    environment:
+      ADMINER_DEFAULT_SERVER: t1-postgres
+    ports:
+      - "8083:8080"
+
+  # Tema 3: Redis Commander (chaves, tipos e TTL no Redis)
+  redis-commander:
+    image: rediscommander/redis-commander:latest
+    environment:
+      REDIS_HOSTS: tema3:t3-redis:6379
+    ports:
+      - "8082:8081"
+    depends_on:
+      - t3-redis
+
+  # Tema 4: Mongo Express (documentos JSON e índices no MongoDB)
+  mongo-express:
+    image: mongo-express:1.0.2
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://t4-mongo:27017
+      ME_CONFIG_BASICAUTH: "false"
+    ports:
+      - "8081:8081"
+    depends_on:
+      t4-mongo:
+        condition: service_healthy
+
+volumes:
+  t1_csv:
+  t1_pg:
+  t2_neo4j:
+  t3_postgres:
+  t4_mongo:
+  t5_influxdb:
+  t5_grafana:

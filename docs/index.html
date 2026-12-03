@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CineLab · Plataforma de Streaming (Laboratório de Banco de Dados)</title>
+  <meta name="description" content="Plataforma de streaming com persistência poliglota: PostgreSQL, Neo4j, Redis, MongoDB e InfluxDB. FATEC Campinas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261203d">
+</head>
+<body>
+
+  <!-- Login e cadastro (Tema 3: sessões e tokens / Tema 1: conta e plano) -->
+  <section id="tela-login" class="login">
+    <div class="login-box">
+      <div class="logo grande">CineLab</div>
+      <p class="sub" id="lg-subtitulo">Entre para assistir</p>
+      <form id="form-login">
+        <input id="lg-nome" type="text" placeholder="Seu nome" autocomplete="name" class="oculto">
+        <input id="lg-email" type="email" placeholder="ana@teste.com" required autocomplete="email">
+        <input id="lg-senha" type="password" placeholder="Senha (mín. 6)" required minlength="6" autocomplete="current-password">
+        <div id="lg-extra" class="oculto">
+          <div class="linha-form">
+            <select id="lg-plano" title="Plano">
+              <option value="1">Padrão com anúncios</option>
+              <option value="2">Padrão</option>
+              <option value="3" selected>Premium</option>
+            </select>
+            <select id="lg-uf" title="Estado"></select>
+          </div>
+        </div>
+        <p id="lg-erro" class="erro"></p>
+        <button type="submit" class="btn" id="btn-entrar">Entrar</button>
+        <button type="button" id="btn-alternar" class="btn2">Criar conta</button>
+        <button type="button" id="btn-demo" class="link">Entrar com conta de demonstração</button>
+      </form>
+      <div class="dica-teste">
+        <b>Acesso de teste</b>
+        <span>Senha de todas as contas: <code>teste123</code></span>
+        <div class="contas-teste">
+          <button type="button" data-email="demo@cinelab.com"><span>demo@cinelab.com</span><small>Premium</small></button>
+          <button type="button" data-email="sofia.15225@email.com"><span>sofia.15225@email.com</span><small>Com anúncios</small></button>
+          <button type="button" data-email="juliana.14160@email.com"><span>juliana.14160@email.com</span><small>Padrão</small></button>
+          <button type="button" data-email="gabriela.33360@email.com"><span>gabriela.33360@email.com</span><small>Premium</small></button>
+        </div>
+        <span class="k">Clique numa conta para preencher. As quase 3 mil contas da amostra do Tema 1 entram com essa senha e já têm até 3 anos de faturas.</span>
+      </div>
+      <div class="tags-login"><span class="tag">Tema 3: login e sessão</span><span class="tag">Tema 1: conta e plano</span></div>
+    </div>
+  </section>
+
+  <section id="tela-app" class="app oculto">
+    <header class="topo">
+      <div class="logo">CineLab</div>
+      <nav>
+        <a href="#" data-tipo="" class="ativo">Início</a>
+        <a href="#" data-tipo="serie">Séries</a>
+        <a href="#" data-tipo="filme">Filmes</a>
+        <a href="#" data-tipo="documentario">Documentários</a>
+        <a href="#" data-secao="conta" class="secao-link">Minha conta</a>
+        <a href="#" data-secao="paineis" class="secao-link">Painéis</a>
+      </nav>
+      <div class="espaco"></div>
+      <input id="busca" type="search" placeholder="Buscar títulos, elenco, direção">
+      <span id="usuario" class="usuario"></span>
+      <button id="btn-sair" class="btn2 pequeno">Sair</button>
+    </header>
+
+    <!-- ===================== Catálogo ===================== -->
+    <div id="secao-catalogo">
+      <section id="destaque" class="destaque">
+        <div class="destaque-texto">
+          <span id="d-selo" class="selo oculto">Filme completo em domínio público</span>
+          <h1 id="d-titulo">Carregando catálogo…</h1>
+          <div id="d-meta" class="chips"></div>
+          <p id="d-sinopse" class="sinopse"></p>
+          <p id="d-extra" class="extra"></p>
+          <div id="d-temporadas" class="temporadas"></div>
+          <div class="acoes">
+            <button id="btn-play" class="btn">&#9654; Assistir</button>
+            <span id="d-progresso" class="progresso-txt"></span>
+          </div>
+          <span class="tag tag-canto">Tema 4: documento do catálogo</span>
+        </div>
+        <div id="d-poster" class="destaque-poster" aria-hidden="true"></div>
+      </section>
+
+      <section id="player" class="player oculto">
+        <div class="player-topo">
+          <strong id="p-titulo">Assistindo</strong>
+          <span class="tag">Tema 5: telemetria a cada 1 s</span>
+        </div>
+        <div class="tela-video" id="tela-video"><span>&#9654;</span></div>
+        <p class="k" id="p-fonte"></p>
+        <div class="barra"><div id="p-barra"></div></div>
+        <div class="metricas">
+          <div><span class="k">Bitrate</span><span class="v" id="p-bitrate">-</span></div>
+          <div><span class="k">Buffer</span><span class="v" id="p-buffer">-</span></div>
+          <div><span class="k">Resolução (plano <span id="p-plano"></span>)</span><span class="v" id="p-res">-</span></div>
+          <div><span class="k">Sessão (Tema 3)</span><span class="v pequeno-v" id="p-sessao">-</span></div>
+        </div>
+        <div class="player-rodape">
+          <span class="k" id="p-eventos">0 eventos enviados</span>
+          <span>
+            <button id="btn-ver-painel" class="link">Ver no painel de telemetria</button>
+            <button id="btn-pausar" class="btn2 pequeno">Pausar</button>
+            <button id="btn-parar" class="btn2 pequeno">Fechar</button>
+          </span>
+        </div>
+      </section>
+
+      <nav class="categorias" id="categorias" aria-label="Categorias"></nav>
+
+      <section id="vista-categoria" class="secao-categoria oculto">
+        <div class="categoria-cab">
+          <div><h2 id="cat-titulo">Categoria</h2><p class="meta" id="cat-info"></p></div>
+          <span class="tag">Tema 4: filtro no catálogo</span>
+        </div>
+        <div class="grade-posters" id="cat-grade"></div>
+        <div class="cat-mais"><button class="btn2" id="cat-mais">Mostrar mais</button></div>
+      </section>
+
+      <div id="vista-inicio">
+      <section id="linha-continuar" class="linha oculto">
+        <div class="linha-topo"><h2>Continuar assistindo</h2><span class="tag">Tema 3: progresso</span></div>
+        <div class="cards" id="continuar"></div>
+      </section>
+
+      <section class="linha" id="linha-dp">
+        <div class="linha-topo">
+          <h2>Clássicos em domínio público <span class="k">filmes completos para assistir agora</span></h2>
+          <span class="tag">Tema 4: documentos com o campo <code>video</code></span>
+        </div>
+        <div class="cards" id="classicos"></div>
+      </section>
+
+      <section class="linha">
+        <div class="linha-topo">
+          <h2>Recomendados pra você</h2>
+          <span>
+            <select id="perfil-grafo" title="Perfil no grafo de recomendações"></select>
+            <span class="tag">Tema 2: grafo</span>
+          </span>
+        </div>
+        <div class="cards" id="recomendados"></div>
+        <p class="k" id="rec-info">Porque quem assistiu o que você viu também assistiu estes</p>
+      </section>
+
+      <section class="linha oculto" id="linha-busca">
+        <div class="linha-topo"><h2 id="busca-titulo">Resultados</h2><span class="tag">Tema 4: busca no catálogo</span></div>
+        <div class="cards" id="resultados"></div>
+      </section>
+
+      <section class="linha" id="explorar">
+        <div class="linha-topo"><h2>Explorar por categoria</h2></div>
+        <div class="tiles" id="tiles"></div>
+      </section>
+
+      <div id="linhas-genero"></div>
+      </div>
+    </div>
+
+    <!-- ===================== Minha conta (Tema 1) ===================== -->
+    <div id="secao-conta" class="oculto">
+      <section class="secao">
+        <div class="linha-topo"><h1>Minha conta</h1><span class="tag">Tema 1: relacional (PostgreSQL)</span></div>
+        <p class="meta" id="conta-resumo"></p>
+        <h2 style="margin:22px 0 10px">Plano</h2>
+        <div class="planos" id="conta-planos"></div>
+        <p class="k" style="margin-top:8px">O plano define a qualidade máxima do vídeo no player e vai na telemetria como <code>plan_tier</code>.</p>
+        <h2 style="margin:22px 0 10px">Faturas</h2>
+        <div class="caixa"><table class="tabela" id="conta-faturas"></table></div>
+      </section>
+    </div>
+
+    <!-- ===================== Painéis (Tema 1 e Tema 5) ===================== -->
+    <div id="secao-paineis" class="oculto">
+      <section class="secao" id="apresentacoes">
+        <div class="linha-topo"><h1>Como cada tema funciona</h1></div>
+        <div class="abas" id="abas-temas" role="tablist"></div>
+        <div id="tema-conteudo"></div>
+      </section>
+      <section class="secao">
+        <div class="linha-topo"><h1>Telemetria de reprodução</h1><span class="tag">Tema 5: séries temporais</span></div>
+        <div class="numeros" id="t5-numeros"></div>
+        <div class="grade">
+          <div class="caixa"><h3>Bitrate médio por minuto (últimos 30 min)</h3><div class="barras" id="t5-minutos"></div></div>
+          <div class="caixa"><h3>Por plano (última hora)</h3><table class="tabela" id="t5-planos"></table></div>
+        </div>
+      </section>
+      <section class="secao">
+        <div class="linha-topo"><h1>Assinaturas e faturamento</h1><span class="tag">Tema 1: consultas SQL do relatório</span></div>
+        <div class="numeros" id="t1-numeros"></div>
+        <div class="grade">
+          <div class="caixa"><h3>Faturamento mensal (faturas pagas) <span class="k">linha clara = reajuste mai/2024</span></h3><div class="barras" id="t1-mensal"></div></div>
+          <div class="caixa"><h3>Inadimplência por forma de pagamento</h3><div class="barras-h" id="t1-inad"></div></div>
+          <div class="caixa"><h3>Faturamento por plano</h3><div class="barras-h" id="t1-plano"></div></div>
+          <div class="caixa"><h3>Top 10 estados por faturamento</h3><div class="barras-h" id="t1-uf"></div></div>
+        </div>
+        <p class="k" style="margin-top:10px">Calculado ao vivo pelo PostgreSQL sobre uma amostra de 1 a cada 15 contas do dataset de 500 mil faturas do Tema 1, mais as contas criadas aqui.</p>
+      </section>
+    </div>
+
+    <footer class="rodape">
+      <span>Status:</span>
+      <span class="status" id="st-tema1">Tema 1</span>
+      <span class="status" id="st-tema2">Tema 2</span>
+      <span class="status" id="st-tema3">Tema 3</span>
+      <span class="status" id="st-tema4">Tema 4</span>
+      <span class="status" id="st-tema5">Tema 5</span>
+      <span class="espaco"></span>
+      <span>Versão online · <a class="link" href="https://github.com/gabrielapiresfat-pixel/cinelab-streaming" target="_blank" rel="noopener">código e versão completa no GitHub</a> · Laboratório de Banco de Dados · FATEC Campinas</span>
+    </footer>
+  </section>
+
+  <script src="config.js?v=20261203d"></script>
+  <script src="apresentacoes.js?v=20261203d"></script>
+  <script src="vendor/d3.min.js"></script>
+  <script src="capas.js?v=20261203d"></script>
+  <script src="laboratorio.js?v=20261203d"></script>
+  <script src="app.js?v=20261203d"></script>
+</body>
+</html>
