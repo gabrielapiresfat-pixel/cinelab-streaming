@@ -7,7 +7,7 @@ library(scales)
 con <- dbConnect(
   RPostgres::Postgres(),
   dbname   = "lab_dados",
-  host     = Sys.getenv("PG_HOST", "192.168.122.247"),
+  host     = Sys.getenv("PG_HOST", "localhost"),
   port     = 5432,
   user     = "admin",
   password = "admin"

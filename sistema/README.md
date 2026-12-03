@@ -54,7 +54,7 @@ Com o sistema no ar, cada tema tem uma ferramenta visual do próprio banco:
 
 | Tema | Abra | O que mostrar |
 | :---: | :--- | :--- |
-| 1 | **Adminer** · http://localhost:8083 (sistema PostgreSQL, servidor `t1-postgres`, usuário `admin`, senha `admin`, base `lab_dados`) | As 4 tabelas e as chaves estrangeiras. Em "Comando SQL", rode a Q1 do relatório e depois tente inserir uma fatura repetida no mesmo mês para ver o `UNIQUE` recusar. |
+| 1 | **Adminer** · http://localhost:8083 (sistema PostgreSQL, servidor `t1-postgres`, usuário `admin`, senha `admin`, base `lab_dados`) | As 4 tabelas e as chaves estrangeiras. Em "Comando SQL", rode a Q1 do relatório e depois tente inserir uma fatura repetida no mesmo mês para ver o `UNIQUE` recusar. Para a demonstração completa de integridade e ACID: `docker compose exec t1-postgres psql -U admin -d lab_dados -f /demo.sql`. |
 | 2 | **Neo4j Browser** · http://localhost:7474 (`neo4j` / `senha12345`) | O grafo desenhado: cole as consultas de `../apresentacoes/tema2-grafos-neo4j/consultas.cypher`. A 1 mostra o modelo, a 2 um título com tudo ligado, a 5 o caminho entre dois atores e a 8 o `PROFILE`. |
 | 3 | **Redis Commander** · http://localhost:8082 | Entre no CineLab, dê play em um clássico e veja aparecerem `session:*`, `access:*`, `refresh:*` (com TTL), `progress:*` e `continue:*`. |
 | 3 | **Swagger do Tema 3** · http://localhost:8003/docs | Login, renovação de token e progresso direto pela API. |
@@ -84,7 +84,7 @@ Assim não foi preciso mudar o código de nenhum grupo para liberar acesso pelo 
 sistema/
 ├── docker-compose.yml        todos os serviços dos temas + interface
 ├── filmes/                   filmes de domínio público (Wikimedia Commons) para o catálogo
-├── tema1/carga.sh            carrega os CSVs do Tema 1 no PostgreSQL
+├── tema1/carga.sh            carrega os CSVs do Tema 1 e cria a função de cobrança
 └── interface/
     ├── Dockerfile            nginx
     ├── nginx.conf            proxy para cada tema

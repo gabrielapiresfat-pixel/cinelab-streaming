@@ -16,8 +16,8 @@ services:
   # gera os CSVs com o gerar_dados.py do grupo (500 mil faturas) e carrega com \copy
   t1-gerar:
     image: python:3.12-slim
-    working_dir: /dados
-    command: sh -c "test -f faturas.csv || (pip install -q numpy pandas && python /tema1/gerar_dados.py)"
+    working_dir: /
+    command: sh -c "test -f /dados/faturas.csv || (pip install -q numpy pandas && python /tema1/gerar_dados.py)"
     volumes:
       - t1_csv:/dados
       - ../apresentacoes/tema1-relacional-postgresql:/tema1:ro
@@ -34,7 +34,8 @@ services:
     volumes:
       - t1_pg:/var/lib/postgresql/data
       - t1_csv:/dados:ro
-      - ../apresentacoes/tema1-relacional-postgresql/criar_tabelas.sql:/docker-entrypoint-initdb.d/01-criar_tabelas.sql:ro
+      - ../apresentacoes/tema1-relacional-postgresql/init/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ../apresentacoes/tema1-relacional-postgresql/demo.sql:/demo.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U admin -d lab_dados"]
       interval: 5s
@@ -45,6 +46,7 @@ services:
     image: postgres:15-alpine
     volumes:
       - ./tema1/carga.sh:/carga.sh:ro
+      - ../apresentacoes/tema1-relacional-postgresql/init/03_funcoes.sql:/funcoes.sql:ro
     command: sh /carga.sh
     depends_on:
       t1-gerar:

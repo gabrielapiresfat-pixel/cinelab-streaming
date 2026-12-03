@@ -13,17 +13,21 @@ window.TEMAS = [
       "Modelou 4 tabelas normalizadas com chaves primárias e estrangeiras, <code>CHECK</code>, <code>UNIQUE</code> e índices nas colunas mais consultadas.",
       "Fez a carga em massa com <code>\\copy</code> num PostgreSQL em Docker: as 500 mil faturas entram em cerca de 7 s, já validadas linha a linha.",
       "Analisou no próprio banco (R com DBI/RPostgres): o PostgreSQL agrega e o R só recebe o resumo e desenha 4 gráficos com ggplot2.",
+      "Na versão 2, a conta ganhou status (<b>ativa, suspensa ou cancelada</b>), uma regra impede fatura paga sem data de pagamento e a função <code>processar_cobranca</code> grava a fatura e o status da conta na <b>mesma transação</b>, travando a fatura com <code>FOR UPDATE</code>.",
+      "O <code>demo.sql</code> mostra tudo funcionando: 6 tentativas inválidas recusadas pelo banco, cobrança recusada suspendendo a conta, <code>ROLLBACK</code> desfazendo um erro no meio, pagamento repetido sem cobrar duas vezes e uma auditoria sem nenhuma inconsistência.",
     ],
     fluxo: [["gerar_dados.py", "gera os CSVs"], ["\\copy", "carga em massa"], ["PostgreSQL", "valida FK, CHECK e UNIQUE"], ["SQL", "GROUP BY e JOIN no banco"], ["R + ggplot2", "só desenha"]],
-    porTras: "Cada fatura que entra é conferida pelo banco: a conta e o plano precisam existir (chave estrangeira), o status só pode ser paga, pendente ou falhou (CHECK) e cada conta só tem uma fatura por mês (UNIQUE). Nenhuma fatura órfã, duplicada ou inválida entra. Na análise, as consultas rodam dentro do PostgreSQL e devolvem no máximo 36 linhas, então o R nunca carrega as 500 mil faturas na memória.",
+    porTras: "Cada fatura que entra é conferida pelo banco: a conta e o plano precisam existir (chave estrangeira), o status só pode ser paga, pendente ou falhou (CHECK), fatura paga precisa ter data de pagamento e cada conta só tem uma fatura por mês (UNIQUE). Nenhuma fatura órfã, duplicada ou inválida entra. Na cobrança, a fatura e o status da conta mudam juntos numa transação: se algo falhar no meio, nada é gravado, e duas cobranças ao mesmo tempo esperam uma pela outra por causa do FOR UPDATE. Na análise, as consultas rodam dentro do PostgreSQL e devolvem no máximo 36 linhas, então o R nunca carrega as 500 mil faturas na memória.",
     modelo: `planos (plano_id PK, nome UNIQUE, telas, qualidade, anuncios)
   │ 1:N
   ├── historico_precos (plano_id FK, vigencia_inicio, vigencia_fim, preco)
   │ 1:N
-contas (conta_id PK, nome, email UNIQUE, uf, plano_id FK, data_cadastro, data_cancelamento)
+contas (conta_id PK, nome, email UNIQUE, uf, plano_id FK, data_cadastro, data_cancelamento,
+        status: ativa | suspensa | cancelada)
   │ 1:N
-faturas (fatura_id PK, conta_id FK, plano_id FK, competencia, valor, forma_pagamento, status)
-         UNIQUE (conta_id, competencia)  → uma fatura por conta por mês`,
+faturas (fatura_id PK, conta_id FK, plano_id FK, competencia, valor, forma_pagamento, status, data_pagamento)
+         UNIQUE (conta_id, competencia)  → uma fatura por conta por mês
+         CHECK  paga ⇔ tem data_pagamento`,
     codigoTitulo: "Q1 · faturamento mensal, assinantes e ticket médio",
     codigo: `SELECT competencia AS mes,
        ROUND(SUM(valor), 2)                            AS faturamento,
@@ -108,7 +112,7 @@ EXPIRE rate:42 60 NX`,
     id: 4,
     nome: "Catálogo de Mídia e Metadados",
     banco: "Documentos · MongoDB",
-    grupo: "Felipe de Farias Bonilha, Thiago de Lima Romariz Duarte e João Victor Casarino Briega",
+    grupo: "Felipe de Farias Bonilha, Thiago de Lima Romariz Duarte, João Victor Casarino Briega e Murilo Moraes Ferrari",
     pasta: "apresentacoes/tema4-documentos-mongodb",
     resumo: "Guarda o catálogo: cada título é um documento JSON com tudo que a tela de detalhes precisa, e cada tipo de título pode ter campos diferentes.",
     fez: [

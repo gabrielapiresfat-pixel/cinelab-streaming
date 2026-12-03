@@ -1,5 +1,5 @@
 services:
-  postgres-lab:
+  postgres:
     image: postgres:15-alpine
     container_name: postgres-lab
     environment:
@@ -9,7 +9,8 @@ services:
     ports:
       - "5432:5432"
     volumes:
-      - pg_lab:/var/lib/postgresql/data
-
+      - ./init:/docker-entrypoint-initdb.d:ro   # roda na 1ª vez: cria tabelas, carrega CSVs, cria função
+      - ./dados:/dados:ro                       # CSVs gerados por gerar_dados.py
+      - pgdata:/var/lib/postgresql/data
 volumes:
-  pg_lab:
+  pgdata:
