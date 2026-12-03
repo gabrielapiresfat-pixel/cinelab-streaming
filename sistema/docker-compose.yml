@@ -94,7 +94,8 @@ services:
     environment:
       NEO4J_AUTH: neo4j/senha12345
     ports:
-      - "7474:7474"
+      - "7474:7474"   # Neo4j Browser
+      - "7687:7687"   # Bolt: o Neo4j Browser conecta por aqui
     volumes:
       - t2_neo4j:/data
     healthcheck:
