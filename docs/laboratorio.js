@@ -30,7 +30,7 @@
     ["i3_orfa", "Integridade: fatura de conta que não existe"],
   ];
   LAB[1] = (el) => {
-    el.innerHTML = `<div class="lab-cab"><h3>Ver na prática: consultas no PostgreSQL</h3><span class="tag">roda de verdade no banco do Supabase</span></div>
+    el.innerHTML = `<div class="lab-cab"><h3>Ver na prática: consultas no PostgreSQL</h3><span class="tag">${DOCKER ? "roda de verdade no PostgreSQL do Docker, sobre as 500 mil faturas" : "roda de verdade no banco do Supabase"}</span></div>
       <div class="lab-duas">
         <div class="lab-lista">${CONSULTAS_T1.map(([id, nome], i) => `<button class="lab-op ${i === 0 ? "ativo" : ""} ${id.startsWith("i") ? "integ" : ""}" data-q="${id}">${esc(nome)}</button>`).join("")}</div>
         <div class="lab-saida">
@@ -192,7 +192,7 @@ RETURN p, length(p) AS saltos`;
 
   // ------------------------------------------------------------------ Tema 3: chaves com TTL
   LAB[3] = (el) => {
-    el.innerHTML = `<div class="lab-cab"><h3>Ver na prática: as chaves da sua sessão</h3><span class="tag">como estariam no Redis, com o TTL correndo</span></div>
+    el.innerHTML = `<div class="lab-cab"><h3>Ver na prática: as chaves da sua sessão</h3><span class="tag">${DOCKER ? "as chaves reais no Redis, com o TTL correndo" : "como estariam no Redis, com o TTL correndo"}</span></div>
       <div class="lab-acoes"><button class="btn pequeno" id="t3-renovar">Renovar o access token</button><button class="btn2 pequeno" id="t3-atualizar">Atualizar</button>
         <span class="k">Dê play em um clássico e volte aqui: aparecem as chaves <code>progress</code> e <code>continue</code>.</span></div>
       <div id="t3-chaves"><p class="k">Carregando…</p></div>
@@ -250,18 +250,25 @@ RETURN p, length(p) AS saltos`;
       return { docs: [...m].sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ _id: k, documentos: n })), examinados: CATALOGO.length }; } },
   ];
   LAB[4] = (el) => {
-    el.innerHTML = `<div class="lab-cab"><h3>Ver na prática: consultas no catálogo de documentos</h3><span class="tag">mesma consulta do mongosh, sobre os ${fmtN(CATALOGO.length)} documentos</span></div>
+    el.innerHTML = `<div class="lab-cab"><h3>Ver na prática: consultas no catálogo de documentos</h3><span class="tag">${DOCKER ? "roda de verdade no MongoDB, com o explain do plano" : `mesma consulta do mongosh, sobre os ${fmtN(CATALOGO.length)} documentos`}</span></div>
       <div class="lab-duas"><div class="lab-lista">${CONSULTAS_T4.map((q, i) => `<button class="lab-op ${i === 0 ? "ativo" : ""}" data-i="${i}">${esc(q.nome)}</button>`).join("")}</div>
       <div class="lab-saida" id="t4-res"></div></div>
-      <p class="k">Na versão online o catálogo fica no navegador, então a consulta é executada aqui sobre os mesmos documentos. Na versão completa (pasta <code>sistema/</code>) ela roda no MongoDB, e dá para ver os documentos no Mongo Express.</p>`;
-    function rodar(i) {
-      const q = CONSULTAS_T4[i]; const t0 = performance.now(); const r = q.rodar(); const ms = performance.now() - t0;
+      <p class="k">${DOCKER ? "A consulta roda no MongoDB do Docker; os documentos também aparecem no Mongo Express (porta 8081)." : "Na versão online o catálogo fica no navegador, então a consulta é executada aqui sobre os mesmos documentos. Na versão completa (pasta <code>sistema/</code>) ela roda no MongoDB, e dá para ver os documentos no Mongo Express."}</p>`;
+    async function rodar(i) {
+      const q = CONSULTAS_T4[i]; let r, ms, indice = q.indice;
+      if (DOCKER) {
+        try {
+          const m = await rpc("t4_consulta", { p_i: i });
+          r = { docs: m.docs, examinados: m.examinados ?? "—", total: m.total }; ms = m.ms; if (m.indice) indice = m.indice;
+        } catch (e) { el.querySelector("#t4-res").innerHTML = `<p class="erro">Não deu para falar com o MongoDB: ${esc(e.message)}</p>`; return; }
+      } else { const t0 = performance.now(); r = q.rodar(); ms = performance.now() - t0; }
+      const total = r.total ?? r.docs.length;
       el.querySelector("#t4-res").innerHTML = `<pre class="codigo">${esc(q.shell)}</pre>
-        <div class="numeros mini"><div class="numero"><span class="k">Documentos retornados</span><span class="v">${fmtN(r.docs.length)}</span></div>
-          <div class="numero"><span class="k">Documentos examinados</span><span class="v">${fmtN(r.examinados)}</span></div>
-          <div class="numero"><span class="k">Como o MongoDB acharia</span><span class="v pequeno-v">${esc(q.indice)}</span></div>
-          <div class="numero"><span class="k">Tempo</span><span class="v">${ms.toFixed(1).replace(".", ",")} ms</span></div></div>
-        <pre class="codigo">${esc(JSON.stringify(r.docs.slice(0, 4), null, 2))}${r.docs.length > 4 ? `\n… e mais ${r.docs.length - 4}` : ""}</pre>`;
+        <div class="numeros mini"><div class="numero"><span class="k">Documentos retornados</span><span class="v">${fmtN(total)}</span></div>
+          <div class="numero"><span class="k">Documentos examinados</span><span class="v">${typeof r.examinados === "number" ? fmtN(r.examinados) : esc(r.examinados)}</span></div>
+          <div class="numero"><span class="k">${DOCKER ? "Plano do MongoDB (explain)" : "Como o MongoDB acharia"}</span><span class="v pequeno-v">${esc(indice)}</span></div>
+          <div class="numero"><span class="k">Tempo</span><span class="v">${Number(ms).toFixed(1).replace(".", ",")} ms</span></div></div>
+        <pre class="codigo">${esc(JSON.stringify(r.docs.slice(0, 4), null, 2))}${total > 4 ? `\n… e mais ${total - 4}` : ""}</pre>`;
     }
     el.querySelectorAll(".lab-op").forEach((b) => b.addEventListener("click", () => { el.querySelectorAll(".lab-op").forEach((x) => x.classList.remove("ativo")); b.classList.add("ativo"); rodar(Number(b.dataset.i)); }));
     rodar(0);

@@ -37,6 +37,7 @@ FROM faturas
 WHERE status = 'paga'
 GROUP BY competencia
 ORDER BY competencia;`,
+    docker: "Roda no PostgreSQL do contêiner <code>t1-postgres</code> com a base completa: 44.869 contas e 500 mil faturas, carregadas pelo <code>t1-carga</code>. Toda conta entra com a senha teste123 e vê suas faturas em <b>Minha conta</b>; trocar de plano atualiza a conta e a fatura do mês numa transação. As tabelas aparecem no Adminer (porta 8083).",
     online: "As mesmas tabelas estão no PostgreSQL do Supabase, com uma amostra de 1 a cada 15 contas. Cada conta da amostra pode entrar no site (senha teste123) e ver suas faturas em <b>Minha conta</b>. Trocar de plano atualiza a conta e a fatura do mês. O painel <b>Assinaturas e faturamento</b>, mais abaixo, roda as consultas Q1 a Q4 ao vivo.",
     numeros: async () => {
       const p = await rpc("t1_painel");
@@ -68,6 +69,7 @@ WHERE o <> u AND NOT (u)-[:ASSISTIU]->(rec)
 RETURN rec.nome AS titulo, count(DISTINCT o) AS usuarios_em_comum
 ORDER BY usuarios_em_comum DESC
 LIMIT 10;`,
+    docker: "O grafo vem do Neo4j do contêiner <code>t2-neo4j</code>, lido com Cypher pelo gateway: os mesmos usuários, títulos e arestas ASSISTIU do <code>seed.py</code> do grupo. A recomendação percorre essas arestas, e o grafo desenhado pode ser visto no Neo4j Browser (porta 7474).",
     online: "O grafo é gerado pelo mesmo <code>seed.py</code> do grupo (mesma semente, mesmos usuários e arestas). A linha <b>Recomendados pra você</b> faz o mesmo percurso da consulta Cypher, só que no navegador, e mostra quantas arestas percorreu e em quanto tempo. Os 80 títulos do grafo também estão no catálogo do Tema 4, com o mesmo identificador.",
     numeros: async () => {
       const nos = GRAFO ? 1000 + GRAFO.titulos.length + 12 + 50 + 8 : 0;
@@ -105,6 +107,7 @@ ZREVRANGE continue:42 0 9
 # Rate limit: conta e expira em 60 s
 INCR   rate:42
 EXPIRE rate:42 60 NX`,
+    docker: "Login, sessão, tokens e progresso passam pela API do grupo (<code>t3-api</code>), que grava no Redis do contêiner <code>t3-redis</code>. O laboratório acima lê as chaves reais do Redis com o TTL correndo, e elas também aparecem no Redis Commander (porta 8082).",
     online: "No Supabase as chaves viraram tabelas com coluna de expiração (<code>t3_sessoes</code>, <code>t3_tokens</code>, <code>t3_progresso</code>), mantendo as mesmas regras: access de 15 min renovado pelo refresh de 7 dias, senha com bcrypt e \"continuar assistindo\" ordenado pelo último acesso. O site entra, renova o token sozinho quando vence e lembra onde você parou em cada filme.",
     numeros: async () => [["Access token", "15 min"], ["Refresh token", "7 dias"], ["Sua sessão", auth ? String(auth.session_id).slice(0, 8) + "…" : "-"]],
   },
@@ -126,6 +129,7 @@ EXPIRE rate:42 60 NX`,
     modelo: null,
     codigoTitulo: "Documento do título em destaque (como está no catálogo)",
     codigo: null,
+    docker: "O catálogo vem do MongoDB do contêiner <code>t4-mongo</code>: os documentos gerados pelo <code>seed.py</code> do grupo, os 80 títulos do grafo e os 19 filmes de domínio público, os únicos com o campo <code>video</code>. As consultas do laboratório rodam no MongoDB com <code>explain</code>, e a coleção aparece no Mongo Express (porta 8081).",
     online: "O catálogo do site tem 1.500 documentos gerados pelo mesmo <code>seed.py</code> do grupo, os 80 títulos do grafo do Tema 2 e <b>19 filmes de domínio público</b>. Esses filmes ganharam um campo novo, <code>video</code>, com o link do arquivo no Wikimedia Commons, e só eles têm esse campo. É o esquema flexível na prática: os outros documentos não mudaram.",
     numeros: async () => [["Documentos no catálogo", fmtN(CATALOGO.length)], ["Com campo video", fmtN(CATALOGO.filter((d) => d.video).length)], ["Séries com episódios embutidos", fmtN(CATALOGO.filter((d) => d.temporadas).length)]],
   },
@@ -158,6 +162,7 @@ CREATE CONTINUOUS QUERY "cq_stream_1m" ON "stream_telemetry" BEGIN
   INTO "agg_1y"."stream_metrics_1m" FROM "raw_7d"."stream_metrics"
   GROUP BY time(1m), "cdn_node", "network", "resolution"
 END;`,
+    docker: "O player manda um ponto por segundo para a API de ingestão do grupo (<code>tema5-ingest</code>), que grava no InfluxDB com retenção <code>raw_7d</code> e resumo por minuto (<code>cq_stream_1m</code>). O painel Telemetria de reprodução lê o InfluxDB com InfluxQL, e o Grafana (porta 3006) mostra os mesmos dados ao vivo.",
     online: "No site, o player dos filmes de domínio público mede a qualidade real do vídeo no seu navegador (buffer à frente, resolução, quadros perdidos e travamentos) e manda um ponto por segundo. Na versão online os pontos vão para uma tabela de série temporal no Supabase, com retenção de 7 dias, e o painel <b>Telemetria de reprodução</b>, logo abaixo, agrega por minuto e por plano.",
     numeros: async () => {
       const r = await rpc("t5_resumo");

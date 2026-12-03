@@ -1,0 +1,9990 @@
+[
+ {
+  "slug": "grafo-t1",
+  "titulo": "Reino Sombrio",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2023"
+  },
+  "generos": [
+   "Ficção Científica",
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Bruno Alves"
+   },
+   {
+    "nome": "João Barros"
+   },
+   {
+    "nome": "João Lima"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Isabela Ramos"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.9,
+   "votos": {
+    "$numberInt": "51850"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Heitor Alves",
+   "duracao_min": {
+    "$numberInt": "91"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t2",
+  "titulo": "Reino Eterno",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2022"
+  },
+  "generos": [
+   "Documentário",
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Olívia Melo"
+   },
+   {
+    "nome": "Isabela Ramos"
+   },
+   {
+    "nome": "Marina Silva"
+   },
+   {
+    "nome": "Lucas Melo"
+   },
+   {
+    "nome": "Felipe Rocha"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.6,
+   "votos": {
+    "$numberInt": "12437"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Gabriela Freitas",
+   "duracao_min": {
+    "$numberInt": "131"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t3",
+  "titulo": "Vento Eterno",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2008"
+  },
+  "generos": [
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Tatiana Freitas"
+   },
+   {
+    "nome": "Elisa Teixeira"
+   },
+   {
+    "nome": "Elisa Alves"
+   },
+   {
+    "nome": "João Barros"
+   },
+   {
+    "nome": "Nicolas Nunes"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.1,
+   "votos": {
+    "$numberInt": "66610"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Karen Pinto",
+   "duracao_min": {
+    "$numberInt": "112"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t4",
+  "titulo": "Horizonte Selvagem",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2022"
+  },
+  "generos": [
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Sérgio Moraes"
+   },
+   {
+    "nome": "Bruno Alves"
+   },
+   {
+    "nome": "Bruno Teixeira"
+   },
+   {
+    "nome": "Heitor Alves"
+   },
+   {
+    "nome": "Tatiana Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.2,
+   "votos": {
+    "$numberInt": "54910"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Karen Pinto"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t5",
+  "titulo": "Destino Dourado",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2010"
+  },
+  "generos": [
+   "Ação",
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Marina Silva"
+   },
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Lucas Costa"
+   },
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Ana Freitas"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.2,
+   "votos": {
+    "$numberInt": "55742"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Lucas Costa"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t6",
+  "titulo": "Farol Perdido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2025"
+  },
+  "generos": [
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Olívia Moraes"
+   },
+   {
+    "nome": "João Silva Jr."
+   },
+   {
+    "nome": "Nicolas Nunes"
+   },
+   {
+    "nome": "Ana Silva"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.2,
+   "votos": {
+    "$numberInt": "29360"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Felipe Rocha"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t7",
+  "titulo": "Horizonte Eterno",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2020"
+  },
+  "generos": [
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Diego Dias"
+   },
+   {
+    "nome": "Rafaela Teixeira"
+   },
+   {
+    "nome": "Felipe Rocha"
+   },
+   {
+    "nome": "Gabriela Barros Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 4.9,
+   "votos": {
+    "$numberInt": "75742"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Felipe Rocha"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t8",
+  "titulo": "Labirinto Perdido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2007"
+  },
+  "generos": [
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Paulo Dias"
+   },
+   {
+    "nome": "Karen Pinto"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Nicolas Nunes"
+   },
+   {
+    "nome": "Tatiana Freitas"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.1,
+   "votos": {
+    "$numberInt": "29077"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Karen Pinto"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t9",
+  "titulo": "Segredo Dourado",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2011"
+  },
+  "generos": [
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Bruno Alves"
+   },
+   {
+    "nome": "Diego Freitas"
+   },
+   {
+    "nome": "Isabela Costa"
+   },
+   {
+    "nome": "Nicolas Nunes"
+   },
+   {
+    "nome": "Heitor Souza Jr."
+   },
+   {
+    "nome": "Heitor Alves"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.7,
+   "votos": {
+    "$numberInt": "38059"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Gabriela Freitas"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t10",
+  "titulo": "Labirinto Final",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2012"
+  },
+  "generos": [
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Paulo Dias"
+   },
+   {
+    "nome": "Olívia Melo"
+   },
+   {
+    "nome": "Sérgio Rocha"
+   },
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Ana Silva"
+   },
+   {
+    "nome": "Elisa Teixeira"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.1,
+   "votos": {
+    "$numberInt": "74930"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Ana Silva",
+   "duracao_min": {
+    "$numberInt": "124"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t11",
+  "titulo": "Labirinto Distante",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2012"
+  },
+  "generos": [
+   "Ação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Marina Silva"
+   },
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Sérgio Moraes"
+   },
+   {
+    "nome": "Carla Ramos"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.6,
+   "votos": {
+    "$numberInt": "23788"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Felipe Rocha",
+   "duracao_min": {
+    "$numberInt": "98"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t12",
+  "titulo": "Segredo Perdido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2011"
+  },
+  "generos": [
+   "Animação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Gabriela Lima"
+   },
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Carla Ramos"
+   },
+   {
+    "nome": "Heitor Pinto"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.1,
+   "votos": {
+    "$numberInt": "24724"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Diego Dias"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t13",
+  "titulo": "Farol Dourado",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2018"
+  },
+  "generos": [
+   "Animação",
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Diego Lima"
+   },
+   {
+    "nome": "Bruno Alves"
+   },
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Diego Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.1,
+   "votos": {
+    "$numberInt": "8329"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Lucas Costa"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t14",
+  "titulo": "Farol Esquecido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2015"
+  },
+  "generos": [
+   "Ficção Científica"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Olívia Moraes"
+   },
+   {
+    "nome": "Isabela Costa"
+   },
+   {
+    "nome": "Isabela Ramos"
+   },
+   {
+    "nome": "Heitor Pinto"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.2,
+   "votos": {
+    "$numberInt": "65166"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Diego Dias"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t15",
+  "titulo": "Labirinto Sombrio",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2013"
+  },
+  "generos": [
+   "Ficção Científica",
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Paulo Dias"
+   },
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Diego Dias"
+   },
+   {
+    "nome": "Bruno Alves"
+   },
+   {
+    "nome": "Olívia Moraes"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.9,
+   "votos": {
+    "$numberInt": "41275"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Bruno Nunes",
+   "duracao_min": {
+    "$numberInt": "144"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t16",
+  "titulo": "Reino Dourado",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2007"
+  },
+  "generos": [
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Karen Souza"
+   },
+   {
+    "nome": "Nicolas Souza"
+   },
+   {
+    "nome": "Felipe Ramos"
+   },
+   {
+    "nome": "Diego Dias"
+   },
+   {
+    "nome": "Karen Pinto"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.8,
+   "votos": {
+    "$numberInt": "47493"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Gabriela Freitas",
+   "duracao_min": {
+    "$numberInt": "123"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t17",
+  "titulo": "Reino Final",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2005"
+  },
+  "generos": [
+   "Terror",
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Heitor Pinto"
+   },
+   {
+    "nome": "Elisa Pinto"
+   },
+   {
+    "nome": "Gabriela Barros Jr."
+   },
+   {
+    "nome": "Paulo Dias"
+   },
+   {
+    "nome": "Carla Ramos"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.6,
+   "votos": {
+    "$numberInt": "32094"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Heitor Alves"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t18",
+  "titulo": "Vento Sombrio",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2009"
+  },
+  "generos": [
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Sérgio Rocha"
+   },
+   {
+    "nome": "Heitor Souza Jr."
+   },
+   {
+    "nome": "Olívia Moraes"
+   },
+   {
+    "nome": "Diego Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.6,
+   "votos": {
+    "$numberInt": "64995"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Diego Dias"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t19",
+  "titulo": "Labirinto Esquecido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2006"
+  },
+  "generos": [
+   "Animação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Karen Pinto"
+   },
+   {
+    "nome": "Diego Dias"
+   },
+   {
+    "nome": "Marina Silva"
+   },
+   {
+    "nome": "Felipe Rocha"
+   },
+   {
+    "nome": "Lucas Costa"
+   },
+   {
+    "nome": "Elisa Teixeira"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.6,
+   "votos": {
+    "$numberInt": "9694"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Isabela Ramos"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t20",
+  "titulo": "Código Invisível",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2026"
+  },
+  "generos": [
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Sérgio Rocha"
+   },
+   {
+    "nome": "Tatiana Freitas"
+   },
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "Vitor Alves"
+   },
+   {
+    "nome": "Felipe Rocha"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.8,
+   "votos": {
+    "$numberInt": "44933"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Bruno Nunes",
+   "duracao_min": {
+    "$numberInt": "104"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t21",
+  "titulo": "Código Perdido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2026"
+  },
+  "generos": [
+   "Terror",
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Ana Dias"
+   },
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Felipe Ramos"
+   },
+   {
+    "nome": "Isabela Ramos"
+   },
+   {
+    "nome": "Carla Ramos"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.8,
+   "votos": {
+    "$numberInt": "87684"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Karen Pinto"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t22",
+  "titulo": "Verão Eterno",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2019"
+  },
+  "generos": [
+   "Comédia",
+   "Ação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Rafaela Teixeira"
+   },
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Elisa Teixeira"
+   },
+   {
+    "nome": "Olívia Moraes"
+   },
+   {
+    "nome": "Nicolas Souza"
+   },
+   {
+    "nome": "Marina Silva"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.1,
+   "votos": {
+    "$numberInt": "41223"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Heitor Alves"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t23",
+  "titulo": "Código Sombrio",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2009"
+  },
+  "generos": [
+   "Comédia",
+   "Animação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Karen Pinto"
+   },
+   {
+    "nome": "Isabela Costa"
+   },
+   {
+    "nome": "Olívia Moraes"
+   },
+   {
+    "nome": "Felipe Costa Jr."
+   },
+   {
+    "nome": "Vitor Teixeira"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.2,
+   "votos": {
+    "$numberInt": "76108"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Felipe Rocha"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t24",
+  "titulo": "Vento Esquecido",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2026"
+  },
+  "generos": [
+   "Comédia",
+   "Animação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Heitor Souza Jr."
+   },
+   {
+    "nome": "Paulo Dias"
+   },
+   {
+    "nome": "João Lima"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.7,
+   "votos": {
+    "$numberInt": "35481"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Elisa Teixeira",
+   "duracao_min": {
+    "$numberInt": "145"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t25",
+  "titulo": "Rio Perdido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2014"
+  },
+  "generos": [
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Ana Freitas"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Marina Silva"
+   },
+   {
+    "nome": "Lucas Melo"
+   },
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Diego Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.1,
+   "votos": {
+    "$numberInt": "40680"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Diego Dias"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t26",
+  "titulo": "Reino Selvagem",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2025"
+  },
+  "generos": [
+   "Terror",
+   "Ação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "João Silva Jr."
+   },
+   {
+    "nome": "Isabela Ramos"
+   },
+   {
+    "nome": "Ana Freitas"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Karen Pinto"
+   }
+  ],
+  "avaliacao": {
+   "media": 5.0,
+   "votos": {
+    "$numberInt": "58511"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Ana Silva",
+   "duracao_min": {
+    "$numberInt": "121"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t27",
+  "titulo": "Rio Distante",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2022"
+  },
+  "generos": [
+   "Ação",
+   "Animação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "João Lima"
+   },
+   {
+    "nome": "Olívia Moraes"
+   },
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "Diego Freitas"
+   },
+   {
+    "nome": "Sérgio Rocha"
+   },
+   {
+    "nome": "Paulo Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.8,
+   "votos": {
+    "$numberInt": "45582"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Bruno Nunes"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t28",
+  "titulo": "Verão Esquecido",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2018"
+  },
+  "generos": [
+   "Ação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "Carla Rocha"
+   },
+   {
+    "nome": "Nicolas Souza"
+   },
+   {
+    "nome": "Diego Lima"
+   },
+   {
+    "nome": "Paulo Silva"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.7,
+   "votos": {
+    "$numberInt": "80174"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Elisa Teixeira",
+   "duracao_min": {
+    "$numberInt": "99"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t29",
+  "titulo": "Rio Invisível",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2016"
+  },
+  "generos": [
+   "Drama",
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Gabriela Lima"
+   },
+   {
+    "nome": "Bruno Nunes"
+   },
+   {
+    "nome": "Lucas Costa"
+   },
+   {
+    "nome": "Heitor Souza Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 3.1,
+   "votos": {
+    "$numberInt": "37774"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Carla Moraes",
+   "duracao_min": {
+    "$numberInt": "101"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t30",
+  "titulo": "Código Distante",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2018"
+  },
+  "generos": [
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Elisa Alves"
+   },
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "Karen Souza"
+   },
+   {
+    "nome": "Olívia Melo"
+   },
+   {
+    "nome": "Marina Barros"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.8,
+   "votos": {
+    "$numberInt": "65178"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Carla Moraes"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t31",
+  "titulo": "Horizonte Final",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2016"
+  },
+  "generos": [
+   "Ficção Científica",
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Felipe Ramos"
+   },
+   {
+    "nome": "Bruno Teixeira"
+   },
+   {
+    "nome": "Sérgio Moraes"
+   },
+   {
+    "nome": "Elisa Teixeira"
+   },
+   {
+    "nome": "Gabriela Barros Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 3.9,
+   "votos": {
+    "$numberInt": "72116"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Ana Silva"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t32",
+  "titulo": "Reino Invisível",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2025"
+  },
+  "generos": [
+   "Romance",
+   "Ação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Lucas Costa"
+   },
+   {
+    "nome": "Sérgio Rocha"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "Gabriela Freitas"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.6,
+   "votos": {
+    "$numberInt": "72218"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Bruno Nunes"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t33",
+  "titulo": "Farol Selvagem",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2016"
+  },
+  "generos": [
+   "Documentário",
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Elisa Alves"
+   },
+   {
+    "nome": "Rafaela Teixeira"
+   },
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   }
+  ],
+  "avaliacao": {
+   "media": 5.0,
+   "votos": {
+    "$numberInt": "89585"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Isabela Ramos"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t34",
+  "titulo": "Destino Distante",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2018"
+  },
+  "generos": [
+   "Ficção Científica"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Elisa Teixeira"
+   },
+   {
+    "nome": "Carla Ramos"
+   },
+   {
+    "nome": "Bruno Teixeira"
+   },
+   {
+    "nome": "Vitor Alves"
+   },
+   {
+    "nome": "Ana Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.3,
+   "votos": {
+    "$numberInt": "23197"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Felipe Rocha",
+   "duracao_min": {
+    "$numberInt": "104"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t35",
+  "titulo": "Labirinto Secreto",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2014"
+  },
+  "generos": [
+   "Documentário",
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Tatiana Dias"
+   },
+   {
+    "nome": "Paulo Dias"
+   },
+   {
+    "nome": "Isabela Ramos"
+   },
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Gabriela Lima"
+   },
+   {
+    "nome": "Carla Ramos"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.3,
+   "votos": {
+    "$numberInt": "1681"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Gabriela Freitas",
+   "duracao_min": {
+    "$numberInt": "147"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t36",
+  "titulo": "Reino Secreto",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2026"
+  },
+  "generos": [
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Ana Silva"
+   },
+   {
+    "nome": "Vitor Teixeira"
+   },
+   {
+    "nome": "Tatiana Dias"
+   },
+   {
+    "nome": "Nicolas Souza"
+   },
+   {
+    "nome": "Heitor Pinto"
+   },
+   {
+    "nome": "Sérgio Rocha"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.4,
+   "votos": {
+    "$numberInt": "37053"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Gabriela Freitas"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t37",
+  "titulo": "Vento Final",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2019"
+  },
+  "generos": [
+   "Animação",
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Karen Souza"
+   },
+   {
+    "nome": "Heitor Souza Jr."
+   },
+   {
+    "nome": "Karen Pinto"
+   },
+   {
+    "nome": "Carla Ramos"
+   },
+   {
+    "nome": "Felipe Rocha"
+   },
+   {
+    "nome": "Tatiana Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.8,
+   "votos": {
+    "$numberInt": "48498"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Diego Dias"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t38",
+  "titulo": "Farol Sombrio",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2007"
+  },
+  "generos": [
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "João Lima"
+   },
+   {
+    "nome": "Bruno Nunes"
+   },
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "Paulo Silva"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.6,
+   "votos": {
+    "$numberInt": "16548"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Diego Dias"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t39",
+  "titulo": "Rio Dourado",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2024"
+  },
+  "generos": [
+   "Animação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Rafaela Teixeira"
+   },
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Felipe Costa Jr."
+   },
+   {
+    "nome": "Elisa Pinto"
+   },
+   {
+    "nome": "Elisa Alves"
+   },
+   {
+    "nome": "Lucas Melo"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.9,
+   "votos": {
+    "$numberInt": "85947"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Gabriela Freitas"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t40",
+  "titulo": "Segredo Sombrio",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2012"
+  },
+  "generos": [
+   "Ação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Olívia Melo"
+   },
+   {
+    "nome": "Lucas Costa"
+   },
+   {
+    "nome": "Elisa Pinto"
+   },
+   {
+    "nome": "Nicolas Nunes"
+   },
+   {
+    "nome": "João Barros"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.9,
+   "votos": {
+    "$numberInt": "89304"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Bruno Nunes"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t41",
+  "titulo": "Código Esquecido",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2022"
+  },
+  "generos": [
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "João Barros"
+   },
+   {
+    "nome": "Carla Ramos"
+   },
+   {
+    "nome": "Nicolas Nunes"
+   },
+   {
+    "nome": "Paulo Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.8,
+   "votos": {
+    "$numberInt": "51758"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Heitor Alves",
+   "duracao_min": {
+    "$numberInt": "98"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t42",
+  "titulo": "Verão Distante",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2019"
+  },
+  "generos": [
+   "Animação",
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Isabela Costa"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Ana Freitas"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.3,
+   "votos": {
+    "$numberInt": "8258"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Lucas Costa"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t43",
+  "titulo": "Código Selvagem",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2021"
+  },
+  "generos": [
+   "Ficção Científica",
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Felipe Costa Jr."
+   },
+   {
+    "nome": "Tatiana Dias"
+   },
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Sérgio Moraes"
+   }
+  ],
+  "avaliacao": {
+   "media": 5.0,
+   "votos": {
+    "$numberInt": "57853"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Heitor Alves"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t44",
+  "titulo": "Reino Perdido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2015"
+  },
+  "generos": [
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Elisa Alves"
+   },
+   {
+    "nome": "Elisa Pinto"
+   },
+   {
+    "nome": "João Lima"
+   },
+   {
+    "nome": "Felipe Costa Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 3.7,
+   "votos": {
+    "$numberInt": "6991"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Carla Moraes"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t45",
+  "titulo": "Segredo Final",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2007"
+  },
+  "generos": [
+   "Documentário",
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Gabriela Lima"
+   },
+   {
+    "nome": "Diego Dias"
+   },
+   {
+    "nome": "Nicolas Souza"
+   },
+   {
+    "nome": "Elisa Alves"
+   },
+   {
+    "nome": "João Silva Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 4.1,
+   "votos": {
+    "$numberInt": "70435"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Isabela Ramos",
+   "duracao_min": {
+    "$numberInt": "97"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t46",
+  "titulo": "Destino Esquecido",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2023"
+  },
+  "generos": [
+   "Animação",
+   "Ação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Elisa Alves"
+   },
+   {
+    "nome": "Gabriela Lima"
+   },
+   {
+    "nome": "Olívia Moraes"
+   },
+   {
+    "nome": "Heitor Souza Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 4.2,
+   "votos": {
+    "$numberInt": "9316"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Felipe Rocha",
+   "duracao_min": {
+    "$numberInt": "111"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t47",
+  "titulo": "Destino Eterno",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2020"
+  },
+  "generos": [
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Bruno Nunes"
+   },
+   {
+    "nome": "Elisa Alves"
+   },
+   {
+    "nome": "Bruno Teixeira"
+   },
+   {
+    "nome": "Carla Ramos"
+   },
+   {
+    "nome": "Diego Lima"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.8,
+   "votos": {
+    "$numberInt": "83253"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Gabriela Freitas",
+   "duracao_min": {
+    "$numberInt": "117"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t48",
+  "titulo": "Destino Perdido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2010"
+  },
+  "generos": [
+   "Drama",
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Felipe Ramos"
+   },
+   {
+    "nome": "Sérgio Rocha"
+   },
+   {
+    "nome": "Rafaela Teixeira"
+   },
+   {
+    "nome": "Carla Ramos"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.2,
+   "votos": {
+    "$numberInt": "62247"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Isabela Ramos"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t49",
+  "titulo": "Horizonte Invisível",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2007"
+  },
+  "generos": [
+   "Drama",
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Diego Dias"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Elisa Alves"
+   },
+   {
+    "nome": "Ana Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.7,
+   "votos": {
+    "$numberInt": "61178"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Heitor Alves",
+   "duracao_min": {
+    "$numberInt": "146"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t50",
+  "titulo": "Código Secreto",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2019"
+  },
+  "generos": [
+   "Romance",
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Gabriela Lima"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Felipe Rocha"
+   },
+   {
+    "nome": "Karen Souza"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.6,
+   "votos": {
+    "$numberInt": "18989"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Gabriela Freitas",
+   "duracao_min": {
+    "$numberInt": "98"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t51",
+  "titulo": "Vento Selvagem",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2022"
+  },
+  "generos": [
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Elisa Teixeira"
+   },
+   {
+    "nome": "Bruno Alves"
+   },
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "Bruno Nunes"
+   },
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Marina Barros"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.5,
+   "votos": {
+    "$numberInt": "62833"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Diego Dias",
+   "duracao_min": {
+    "$numberInt": "105"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t52",
+  "titulo": "Reino Esquecido",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2024"
+  },
+  "generos": [
+   "Ficção Científica"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Carla Ramos"
+   },
+   {
+    "nome": "Heitor Alves"
+   },
+   {
+    "nome": "Rafaela Teixeira"
+   },
+   {
+    "nome": "Nicolas Souza"
+   },
+   {
+    "nome": "João Barros"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.0,
+   "votos": {
+    "$numberInt": "69339"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Carla Moraes",
+   "duracao_min": {
+    "$numberInt": "131"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t53",
+  "titulo": "Horizonte Sombrio",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2016"
+  },
+  "generos": [
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Sérgio Rocha"
+   },
+   {
+    "nome": "Bruno Nunes"
+   },
+   {
+    "nome": "Vitor Teixeira"
+   },
+   {
+    "nome": "Rafaela Teixeira"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.4,
+   "votos": {
+    "$numberInt": "3644"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Carla Moraes"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t54",
+  "titulo": "Farol Eterno",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2017"
+  },
+  "generos": [
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Ana Freitas"
+   },
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Elisa Pinto"
+   },
+   {
+    "nome": "Vitor Teixeira"
+   },
+   {
+    "nome": "Diego Lima"
+   }
+  ],
+  "avaliacao": {
+   "media": 5.0,
+   "votos": {
+    "$numberInt": "12028"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "João Lima"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t55",
+  "titulo": "Segredo Esquecido",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2023"
+  },
+  "generos": [
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Carla Ramos"
+   },
+   {
+    "nome": "Diego Freitas"
+   },
+   {
+    "nome": "Elisa Teixeira"
+   },
+   {
+    "nome": "Marina Silva"
+   },
+   {
+    "nome": "Bruno Alves"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.0,
+   "votos": {
+    "$numberInt": "21994"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Isabela Ramos",
+   "duracao_min": {
+    "$numberInt": "130"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t56",
+  "titulo": "Código Final",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2005"
+  },
+  "generos": [
+   "Animação",
+   "Ação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Ana Freitas"
+   },
+   {
+    "nome": "João Barros"
+   },
+   {
+    "nome": "Felipe Costa Jr."
+   },
+   {
+    "nome": "João Lima"
+   },
+   {
+    "nome": "Heitor Pinto"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.1,
+   "votos": {
+    "$numberInt": "65989"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Gabriela Freitas"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t57",
+  "titulo": "Farol Final",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2021"
+  },
+  "generos": [
+   "Animação",
+   "Ficção Científica"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Sérgio Rocha"
+   },
+   {
+    "nome": "Sérgio Moraes"
+   },
+   {
+    "nome": "Ana Dias"
+   },
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Felipe Rocha"
+   },
+   {
+    "nome": "Isabela Melo Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 4.2,
+   "votos": {
+    "$numberInt": "25678"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Gabriela Freitas",
+   "duracao_min": {
+    "$numberInt": "115"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t58",
+  "titulo": "Destino Final",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2012"
+  },
+  "generos": [
+   "Documentário",
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Ana Dias"
+   },
+   {
+    "nome": "Lucas Costa"
+   },
+   {
+    "nome": "Lucas Melo"
+   },
+   {
+    "nome": "Nicolas Souza"
+   },
+   {
+    "nome": "Carla Rocha"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.5,
+   "votos": {
+    "$numberInt": "29819"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Ana Silva"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t59",
+  "titulo": "Verão Sombrio",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2015"
+  },
+  "generos": [
+   "Terror",
+   "Animação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Felipe Rocha"
+   },
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Gabriela Barros Jr."
+   },
+   {
+    "nome": "Gabriela Lima"
+   },
+   {
+    "nome": "Lucas Melo"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.0,
+   "votos": {
+    "$numberInt": "3898"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Ana Silva"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t60",
+  "titulo": "Destino Sombrio",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2020"
+  },
+  "generos": [
+   "Animação",
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Tatiana Dias"
+   },
+   {
+    "nome": "Olívia Melo"
+   },
+   {
+    "nome": "Felipe Ramos"
+   },
+   {
+    "nome": "Elisa Pinto"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.9,
+   "votos": {
+    "$numberInt": "25481"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Ana Silva",
+   "duracao_min": {
+    "$numberInt": "129"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t61",
+  "titulo": "Verão Secreto",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2014"
+  },
+  "generos": [
+   "Animação",
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Heitor Pinto"
+   },
+   {
+    "nome": "Heitor Souza Jr."
+   },
+   {
+    "nome": "Paulo Dias"
+   },
+   {
+    "nome": "Bruno Teixeira"
+   },
+   {
+    "nome": "Carla Rocha"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.6,
+   "votos": {
+    "$numberInt": "45912"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Isabela Ramos",
+   "duracao_min": {
+    "$numberInt": "131"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t62",
+  "titulo": "Horizonte Dourado",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2013"
+  },
+  "generos": [
+   "Terror",
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Ana Dias"
+   },
+   {
+    "nome": "Heitor Alves"
+   },
+   {
+    "nome": "Olívia Moraes"
+   },
+   {
+    "nome": "Elisa Pinto"
+   },
+   {
+    "nome": "Lucas Costa"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.4,
+   "votos": {
+    "$numberInt": "29833"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Bruno Nunes"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t63",
+  "titulo": "Horizonte Esquecido",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2011"
+  },
+  "generos": [
+   "Terror",
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Tatiana Freitas"
+   },
+   {
+    "nome": "Tatiana Dias"
+   },
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Olívia Melo"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.7,
+   "votos": {
+    "$numberInt": "63362"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "João Lima",
+   "duracao_min": {
+    "$numberInt": "85"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t64",
+  "titulo": "Destino Invisível",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2010"
+  },
+  "generos": [
+   "Ação",
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Sérgio Moraes"
+   },
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "Diego Dias"
+   },
+   {
+    "nome": "Paulo Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.8,
+   "votos": {
+    "$numberInt": "45189"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Isabela Ramos"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t65",
+  "titulo": "Rio Sombrio",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2009"
+  },
+  "generos": [
+   "Comédia",
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Tatiana Dias"
+   },
+   {
+    "nome": "Karen Souza"
+   },
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Isabela Costa"
+   },
+   {
+    "nome": "Bruno Teixeira"
+   },
+   {
+    "nome": "Lucas Costa"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.7,
+   "votos": {
+    "$numberInt": "15816"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Ana Silva"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t66",
+  "titulo": "Segredo Selvagem",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2013"
+  },
+  "generos": [
+   "Comédia",
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Lucas Melo"
+   },
+   {
+    "nome": "Elisa Teixeira"
+   },
+   {
+    "nome": "Rafaela Teixeira"
+   },
+   {
+    "nome": "Ana Freitas"
+   },
+   {
+    "nome": "Diego Lima"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.0,
+   "votos": {
+    "$numberInt": "23499"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Bruno Nunes",
+   "duracao_min": {
+    "$numberInt": "140"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t67",
+  "titulo": "Labirinto Selvagem",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2009"
+  },
+  "generos": [
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Heitor Alves"
+   },
+   {
+    "nome": "Paulo Dias"
+   },
+   {
+    "nome": "Isabela Melo Jr."
+   },
+   {
+    "nome": "Gabriela Lima"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.2,
+   "votos": {
+    "$numberInt": "51983"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Bruno Nunes",
+   "duracao_min": {
+    "$numberInt": "144"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t68",
+  "titulo": "Reino Distante",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2021"
+  },
+  "generos": [
+   "Animação",
+   "Ficção Científica"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "14",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Heitor Pinto"
+   },
+   {
+    "nome": "Vitor Teixeira"
+   },
+   {
+    "nome": "Rafaela Teixeira"
+   },
+   {
+    "nome": "Vitor Alves"
+   },
+   {
+    "nome": "Diego Dias"
+   },
+   {
+    "nome": "Gabriela Barros Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 4.5,
+   "votos": {
+    "$numberInt": "11230"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Elisa Teixeira",
+   "duracao_min": {
+    "$numberInt": "105"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t69",
+  "titulo": "Vento Perdido",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2011"
+  },
+  "generos": [
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Karen Pinto"
+   },
+   {
+    "nome": "Paulo Silva"
+   },
+   {
+    "nome": "Lucas Costa"
+   },
+   {
+    "nome": "Paulo Dias"
+   }
+  ],
+  "avaliacao": {
+   "media": 5.0,
+   "votos": {
+    "$numberInt": "3710"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Karen Pinto",
+   "duracao_min": {
+    "$numberInt": "104"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t70",
+  "titulo": "Verão Perdido",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2010"
+  },
+  "generos": [
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Tatiana Freitas"
+   },
+   {
+    "nome": "Karen Souza"
+   },
+   {
+    "nome": "Tatiana Dias"
+   },
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "Olívia Melo"
+   },
+   {
+    "nome": "Heitor Souza Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 4.8,
+   "votos": {
+    "$numberInt": "86064"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Heitor Alves",
+   "duracao_min": {
+    "$numberInt": "103"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t71",
+  "titulo": "Horizonte Perdido",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2019"
+  },
+  "generos": [
+   "Ficção Científica"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Sérgio Rocha"
+   },
+   {
+    "nome": "Carla Ramos"
+   },
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Heitor Pinto"
+   },
+   {
+    "nome": "Heitor Alves"
+   },
+   {
+    "nome": "Olívia Moraes"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.7,
+   "votos": {
+    "$numberInt": "62274"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Elisa Teixeira"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "3"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t72",
+  "titulo": "Vento Dourado",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2025"
+  },
+  "generos": [
+   "Terror"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Diego Dias"
+   },
+   {
+    "nome": "Karen Pinto"
+   },
+   {
+    "nome": "Vitor Teixeira"
+   },
+   {
+    "nome": "Tatiana Freitas"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.3,
+   "votos": {
+    "$numberInt": "71964"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Carla Moraes",
+   "duracao_min": {
+    "$numberInt": "101"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t73",
+  "titulo": "Farol Invisível",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2019"
+  },
+  "generos": [
+   "Animação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "L",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Elisa Pinto"
+   },
+   {
+    "nome": "Felipe Ramos"
+   },
+   {
+    "nome": "Sérgio Moraes"
+   },
+   {
+    "nome": "Marina Silva"
+   },
+   {
+    "nome": "Olívia Moraes"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.0,
+   "votos": {
+    "$numberInt": "85254"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Lucas Costa"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t74",
+  "titulo": "Vento Distante",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2019"
+  },
+  "generos": [
+   "Ação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Ana Dias"
+   },
+   {
+    "nome": "Tatiana Freitas"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Bruno Nunes"
+   },
+   {
+    "nome": "Felipe Rocha"
+   },
+   {
+    "nome": "Olívia Melo"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.5,
+   "votos": {
+    "$numberInt": "18351"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Gabriela Freitas"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t75",
+  "titulo": "Farol Distante",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2026"
+  },
+  "generos": [
+   "Ação",
+   "Documentário"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Nicolas Nunes"
+   },
+   {
+    "nome": "Bruno Alves"
+   },
+   {
+    "nome": "Isabela Costa"
+   },
+   {
+    "nome": "Sérgio Moraes"
+   },
+   {
+    "nome": "Lucas Costa"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.7,
+   "votos": {
+    "$numberInt": "27761"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Carla Moraes",
+   "duracao_min": {
+    "$numberInt": "88"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t76",
+  "titulo": "Rio Selvagem",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2025"
+  },
+  "generos": [
+   "Comédia",
+   "Ficção Científica"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "12",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Bruno Teixeira"
+   },
+   {
+    "nome": "Ana Dias"
+   },
+   {
+    "nome": "Carla Ramos"
+   },
+   {
+    "nome": "Gabriela Freitas"
+   },
+   {
+    "nome": "Karen Pinto"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.4,
+   "votos": {
+    "$numberInt": "65788"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Felipe Rocha"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t77",
+  "titulo": "Verão Dourado",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2018"
+  },
+  "generos": [
+   "Terror",
+   "Romance"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Carla Moraes"
+   },
+   {
+    "nome": "João Barros"
+   },
+   {
+    "nome": "Felipe Rocha"
+   },
+   {
+    "nome": "Ana Dias"
+   },
+   {
+    "nome": "Rafaela Nunes"
+   },
+   {
+    "nome": "Gabriela Barros Jr."
+   }
+  ],
+  "avaliacao": {
+   "media": 3.7,
+   "votos": {
+    "$numberInt": "71449"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Gabriela Freitas"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t78",
+  "titulo": "Labirinto Eterno",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2017"
+  },
+  "generos": [
+   "Animação"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "10",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Marina Barros"
+   },
+   {
+    "nome": "Nicolas Nunes"
+   },
+   {
+    "nome": "Diego Freitas"
+   },
+   {
+    "nome": "Vitor Alves"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.1,
+   "votos": {
+    "$numberInt": "46471"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Gabriela Freitas",
+   "duracao_min": {
+    "$numberInt": "143"
+   }
+  }
+ },
+ {
+  "slug": "grafo-t79",
+  "titulo": "Rio Secreto",
+  "tipo": "serie",
+  "ano": {
+   "$numberInt": "2025"
+  },
+  "generos": [
+   "Ação",
+   "Comédia"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Isabela Ramos"
+   },
+   {
+    "nome": "Tatiana Dias"
+   },
+   {
+    "nome": "Isabela Costa"
+   },
+   {
+    "nome": "Elisa Pinto"
+   },
+   {
+    "nome": "Lucas Melo"
+   },
+   {
+    "nome": "Heitor Alves"
+   }
+  ],
+  "avaliacao": {
+   "media": 4.6,
+   "votos": {
+    "$numberInt": "67832"
+   }
+  },
+  "ficha_tecnica": {
+   "criador": "Elisa Teixeira"
+  },
+  "temporadas": [
+   {
+    "numero": {
+     "$numberInt": "1"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   },
+   {
+    "numero": {
+     "$numberInt": "2"
+    },
+    "episodios": [
+     {
+      "numero": {
+       "$numberInt": "1"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "2"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "3"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "4"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "5"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "6"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "7"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     },
+     {
+      "numero": {
+       "$numberInt": "8"
+      },
+      "duracao_min": {
+       "$numberInt": "45"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grafo-t80",
+  "titulo": "Labirinto Invisível",
+  "tipo": "filme",
+  "ano": {
+   "$numberInt": "2025"
+  },
+  "generos": [
+   "Drama"
+  ],
+  "sinopse": "Título do grafo de recomendações (Tema 2).",
+  "classificacao_indicativa": "16",
+  "idiomas_audio": [
+   "pt-BR",
+   "en"
+  ],
+  "legendas": [
+   "pt-BR",
+   "es"
+  ],
+  "elenco": [
+   {
+    "nome": "Ana Silva"
+   },
+   {
+    "nome": "Paulo Dias"
+   },
+   {
+    "nome": "Gabriela Lima"
+   },
+   {
+    "nome": "Felipe Rocha"
+   },
+   {
+    "nome": "Olívia Melo"
+   },
+   {
+    "nome": "Heitor Alves"
+   }
+  ],
+  "avaliacao": {
+   "media": 3.3,
+   "votos": {
+    "$numberInt": "20001"
+   }
+  },
+  "ficha_tecnica": {
+   "direcao": "Elisa Teixeira",
+   "duracao_min": {
+    "$numberInt": "150"
+   }
+  }
+ }
+]

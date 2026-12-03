@@ -7,6 +7,7 @@
 
 const $ = (id) => document.getElementById(id);
 const CFG = window.CINELAB_CONFIG || {};
+const DOCKER = CFG.modo === "docker";  // versão Docker: as mesmas chamadas vão para o gateway, que usa os bancos de verdade
 // pares de cores dos cartazes (tons de cinema: veludo, sépia, petróleo, vinho, musgo)
 const CORES = [["#2E3F66", "#121A2C"], ["#7A3B2E", "#2A1410"], ["#1F5A57", "#0B2221"], ["#6B2D4A", "#25101B"], ["#4F5B2C", "#1C2110"],
                ["#8A6A2F", "#2E220D"], ["#3D3466", "#16122A"], ["#5C3A24", "#21140C"], ["#2D5470", "#0F1E29"], ["#704040", "#281515"]];
@@ -384,7 +385,7 @@ async function mostrarTema(t) {
         <div class="caixa"><h3>${esc(t.codigoTitulo)}</h3><pre class="codigo">${esc(codigo)}</pre></div>
       </div>
       <div class="caixa lab" id="tema-lab"></div>
-      <div class="caixa online"><h3>Na versão online</h3><p>${t.online}</p></div>
+      <div class="caixa online"><h3>${DOCKER ? "Na versão Docker" : "Na versão online"}</h3><p>${DOCKER && t.docker ? t.docker : t.online}</p></div>
     </div>`;
   try { LABORATORIO.montar(t.id, $("tema-lab")); } catch (e) { $("tema-lab").innerHTML = `<p class="erro">Não deu para abrir o laboratório: ${esc(e.message)}</p>`; }
   try { numeros("tema-numeros", await t.numeros()); } catch (e) { $("tema-numeros").innerHTML = ""; }
@@ -566,10 +567,10 @@ function salvarProgresso() {
 
 // ------------------------------------------------------------ início
 async function carregarDados() {
-  const [cat, gr] = await Promise.all([
-    fetch("dados/catalogo.json?v=20261203d").then((r) => r.json()).catch(() => []),
-    fetch("dados/grafo.json?v=20261203d").then((r) => r.json()).catch(() => null),
-  ]);
+  const [cat, gr] = await Promise.all(DOCKER
+    ? [rpc("t4_catalogo").catch(() => []), rpc("t2_grafo").catch(() => null)]  // MongoDB e Neo4j
+    : [fetch("dados/catalogo.json?v=20261203d").then((r) => r.json()).catch(() => []),
+       fetch("dados/grafo.json?v=20261203d").then((r) => r.json()).catch(() => null)]);
   CATALOGO = cat; PORSLUG = Object.fromEntries(cat.map((d) => [d.slug, d]));
   status("tema4", cat.length > 0);
   if (gr) { GRAFO = T2.montar(gr); status("tema2", true); } else status("tema2", false);
@@ -585,7 +586,18 @@ async function abrirApp() {
   try { conta = await rpcSessao("t1_minha_conta"); status("tema1", true); } catch (e) { status("tema1", false); }
   rpc("t5_resumo").then(() => status("tema5", true)).catch(() => status("tema5", false));
 }
+function aplicarModo() {
+  if (!DOCKER) return;
+  const ferramentas = [["Adminer (Tema 1)", 8083], ["Neo4j Browser (Tema 2)", 7474], ["Redis Commander (Tema 3)", 8082],
+                       ["Mongo Express (Tema 4)", 8081], ["Grafana (Tema 5)", 3006]];
+  const host = location.hostname || "localhost";
+  $("rodape-versao").innerHTML = "Versão Docker · ver os bancos: " + ferramentas.map(([n, p]) =>
+    `<a class="link" href="http://${host}:${p}" target="_blank" rel="noopener">${n}</a>`).join(" · ");
+  $("dica-contas").textContent = "Clique numa conta para preencher. Todas as 44.869 contas do Tema 1 entram com essa senha, com até 3 anos de faturas.";
+  $("nota-painel-t1").textContent = "Calculado ao vivo pelo PostgreSQL do Docker sobre a base completa do Tema 1 (500 mil faturas), mais as contas criadas aqui.";
+}
 (async function iniciar() {
+  aplicarModo();
   await carregarDados();
   const salvo = ler("cinelab-auth");
   if (!salvo) return;

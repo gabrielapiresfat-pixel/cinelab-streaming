@@ -6,10 +6,43 @@ name: cinelab
 
 services:
   # ---------------- Interface (CineLab) ----------------
+  # Interface: a mesma do site (pasta docs/), servida pelo nginx em http://localhost:3000
   interface:
-    build: ./interface
+    build:
+      context: ..
+      dockerfile: sistema/interface/Dockerfile
     ports:
       - "3000:80"
+    depends_on:
+      - gateway
+    restart: unless-stopped
+
+  # Gateway: atende as chamadas da interface usando os cinco bancos de verdade
+  gateway:
+    build: ./gateway
+    environment:
+      T1_DSN: postgresql://admin:admin@t1-postgres:5432/lab_dados
+      T3_API: http://t3-api:8000
+      T3_REDIS: redis://t3-redis:6379/0
+      T4_MONGO: mongodb://t4-mongo:27017
+      T4_DB: streaming
+      T2_NEO4J: http://t2-neo4j:7474
+      T2_USER: neo4j
+      T2_PASSWORD: senha12345
+      T5_INGEST: http://tema5-ingest:8091
+      T5_INFLUX: http://tema5-influxdb:8086
+      SENHA_TESTE: teste123
+    depends_on:
+      t1-carga:
+        condition: service_completed_successfully
+      t2-app:
+        condition: service_started
+      t3-api:
+        condition: service_started
+      t4-filmes:
+        condition: service_completed_successfully
+      tema5-ingest:
+        condition: service_started
     restart: unless-stopped
 
   # ---------------- Tema 1: Relacional (PostgreSQL) ----------------
@@ -154,9 +187,12 @@ services:
   # Filmes de domínio público (Wikimedia Commons) entram no catálogo com o campo "video"
   t4-filmes:
     image: mongo:7
+    # clássicos com vídeo + os 80 títulos do grafo do Tema 2 (mesmo id nos dois bancos)
     command: >
+      sh -c "mongoimport --uri mongodb://t4-mongo:27017/streaming --collection titulos
+      --jsonArray --mode upsert --upsertFields slug --file /filmes/filmes_dominio_publico.mongo.json &&
       mongoimport --uri mongodb://t4-mongo:27017/streaming --collection titulos
-      --jsonArray --mode upsert --upsertFields slug --file /filmes/filmes_dominio_publico.mongo.json
+      --jsonArray --mode upsert --upsertFields slug --file /filmes/grafo_titulos.mongo.json"
     volumes:
       - ./filmes:/filmes:ro
     depends_on:

@@ -13,23 +13,24 @@ Na primeira vez leva alguns minutos (download das imagens e carga dos dados de e
 
 **http://localhost:3000**
 
-Na tela de login, use **"Entrar com conta de demonstração"** ou crie uma conta.
+A interface é **a mesma do site** (visual, categorias, capas, painéis e laboratórios), mas aqui cada parte usa o banco de verdade do seu tema. Na tela de login, clique numa das contas de teste ou digite o e-mail de qualquer uma das 44.869 contas do Tema 1 com a senha **teste123**. Também dá para criar uma conta nova.
 
 Para parar: `Ctrl+C`. Para apagar os dados e recomeçar do zero: `docker compose down -v`.
 
-## O que a interface mostra
+## O que a interface mostra e de onde vem
 
-| Parte da tela | Tema | De onde vem |
+| Parte da tela | Tema | Banco de verdade |
 | :--- | :---: | :--- |
-| Login, cadastro e sessão | 3 | `POST /auth/login` e `/auth/register` (Redis guarda sessão e tokens) |
-| Plano da conta (Premium, Padrão, com anúncios) | 1 | Escolhido na tela; define a qualidade do vídeo e vai na telemetria |
-| Destaque com detalhes, elenco, idiomas e temporadas | 4 | `GET /titulos/{slug}` (um documento só, sem JOIN) |
-| Linhas por gênero, menu Séries/Filmes e busca | 4 | `GET /busca` (índice de texto e filtros) |
-| Recomendados pra você | 2 | `GET /api/recomendar` (consulta Cypher no grafo) |
-| Continuar assistindo e "Você parou em…" | 3 | `PUT/GET /playback` (hash e sorted set no Redis) |
-| Clássicos em domínio público (filme completo) | 4 | 19 documentos com o campo `video`, importados no MongoDB pelo serviço `t4-filmes` |
-| Player com bitrate, buffer e resolução | 5 | `POST /api/v1/telemetry` a cada 1 segundo; nos clássicos, medido no vídeo real |
-| Status dos temas no rodapé | todos | Verde = no ar, vermelho = fora do ar |
+| Login, cadastro, sessão e tokens | 3 | API do grupo (`t3-api`) → **Redis** (`session:*`, `access:*`, `refresh:*` com TTL) |
+| Minha conta, faturas e troca de plano | 1 | **PostgreSQL** com a base completa (500 mil faturas); troca de plano numa transação |
+| Catálogo, categorias, busca e detalhes | 4 | **MongoDB** (`streaming.titulos`): acervo do grupo + 80 títulos do grafo + 19 clássicos com `video` |
+| Recomendados pra você | 2 | **Neo4j**: usuários, títulos e arestas `ASSISTIU` lidos com Cypher |
+| Continuar assistindo e "Você parou em…" | 3 | API do grupo → **Redis** (hash `progress:*` e sorted set `continue:*`) |
+| Player com bitrate, buffer e travamentos | 5 | API de ingestão do grupo (`tema5-ingest`) → **InfluxDB** (`raw_7d`, `cq_stream_1m`) |
+| Painéis: Assinaturas e faturamento | 1 | Consultas Q1 a Q4 rodando no PostgreSQL |
+| Painéis: Telemetria de reprodução | 5 | InfluxQL no InfluxDB, agregado por minuto e por plano |
+| Painéis: laboratório de cada tema | todos | SQL com `EXPLAIN` e testes de integridade (1), grafo desenhado (2), chaves reais do Redis com TTL (3), consultas no MongoDB com `explain` (4), pontos do InfluxDB (5) |
+| Status dos temas e atalhos no rodapé | todos | Verde = no ar; links para Adminer, Neo4j Browser, Redis Commander, Mongo Express e Grafana |
 
 Se um tema estiver fora do ar, a interface continua funcionando e só aquela parte fica indisponível.
 
@@ -67,29 +68,46 @@ A interface do CineLab também tem esses atalhos no rodapé.
 
 ## Como a interface fala com os temas
 
-A interface é servida por um nginx que também funciona como proxy. O navegador só conversa com `localhost:3000`, e o nginx repassa cada chamada para o tema certo:
+O site online chama funções do Supabase (`/rest/v1/rpc/<função>`). Na versão Docker, a interface faz **as mesmas chamadas**, mas para o serviço `gateway`, que responde usando os cinco bancos: assim o código da interface é um só (pasta `docs/`) e muda só o arquivo de configuração (`interface/config.docker.js`).
+
+```
+navegador → interface (nginx :3000) → /api/gateway → gateway
+                                                     ├── PostgreSQL  (t1-postgres)    contas, faturas, painel, laboratório SQL
+                                                     ├── Neo4j       (t2-neo4j)       grafo com Cypher
+                                                     ├── API Tema 3  (t3-api) → Redis login, tokens, progresso
+                                                     ├── Redis       (t3-redis)       chaves e TTL no laboratório
+                                                     ├── MongoDB     (t4-mongo)       catálogo e consultas com explain
+                                                     ├── API Tema 5  (tema5-ingest)   grava a telemetria no InfluxDB
+                                                     └── InfluxDB    (tema5-influxdb) painel e pontos com InfluxQL
+```
+
+O login usa a API do Tema 3 de verdade. Na primeira vez que uma conta do Tema 1 entra com a senha de teste, o gateway cria o usuário no Tema 3 e liga os dois pela tabela `vinculo_usuario` (no PostgreSQL do Tema 1).
+
+As APIs de cada grupo continuam acessíveis pelo mesmo endereço, para demonstração:
 
 | Caminho na interface | Vai para |
 | :--- | :--- |
+| `/api/gateway/...` | `gateway:8000` |
 | `/api/tema2/...` | `t2-app:5000` |
 | `/api/tema3/...` | `t3-api:8000` |
 | `/api/tema4/...` | `t4-api:8000` |
 | `/api/tema5/...` | `tema5-ingest:8091` |
 
-Assim não foi preciso mudar o código de nenhum grupo para liberar acesso pelo navegador (CORS). Os serviços são construídos direto das pastas em `../apresentacoes/`, então qualquer atualização de um grupo já entra no sistema.
+Os serviços são construídos direto das pastas em `../apresentacoes/`, então qualquer atualização de um grupo já entra no sistema.
 
 ## Arquivos
 
 ```
 sistema/
-├── docker-compose.yml        todos os serviços dos temas + interface
-├── filmes/                   filmes de domínio público (Wikimedia Commons) para o catálogo
+├── docker-compose.yml        todos os serviços dos temas + gateway + interface
+├── filmes/                   clássicos de domínio público e títulos do grafo, importados no MongoDB
 ├── tema1/carga.sh            carrega os CSVs do Tema 1 e cria a função de cobrança
+├── gateway/                  responde as chamadas da interface usando os cinco bancos (FastAPI)
+│   ├── main.py
+│   ├── requirements.txt
+│   └── Dockerfile
 └── interface/
-    ├── Dockerfile            nginx
-    ├── nginx.conf            proxy para cada tema
-    └── public/
-        ├── index.html
-        ├── style.css
-        └── app.js            chamadas às APIs de cada tema
+    ├── Dockerfile            nginx com os arquivos de ../docs (a mesma interface do site)
+    ├── config.docker.js      aponta a interface para o gateway
+    └── nginx.conf            proxy para o gateway e para as APIs de cada tema
 ```
